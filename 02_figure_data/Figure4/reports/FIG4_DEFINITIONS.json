@@ -1,0 +1,117 @@
+{
+  "baseline": {
+    "h": 0.155,
+    "c": 2000,
+    "max_root_refinement": 2.8421709430404007e-13,
+    "fes_refinement_RMS": 9.751580021305253e-14,
+    "population_FES_RMSE": 0.21318907181786564,
+    "max_root_residual": 1.7717965973981347e-13,
+    "min_J_singular_value": 0.024332148735160587
+  },
+  "scaled_half": {
+    "h": 0.0775,
+    "c": 8000,
+    "max_root_refinement": 5.115907697472721e-13,
+    "fes_refinement_RMS": 1.1835522099147357e-13,
+    "population_FES_RMSE": 0.07316286394972313,
+    "max_root_residual": 1.6683255047742716e-11,
+    "min_J_singular_value": 0.02759604599091062
+  },
+  "baseline_decomposition": [
+    {
+      "rep": 1,
+      "rms": [
+        0.005662846681769726,
+        0.21031880777696274,
+        0.05742596256546162,
+        0.2214099410182775
+      ],
+      "squared_terms": [
+        3.2067832541230396e-05,
+        0.04423400090472301,
+        0.0032977411765697994
+      ],
+      "cross_terms": [
+        0.0011835116052988592,
+        1.4412625480719599e-05,
+        0.0002606278371035158
+      ],
+      "vector_closure": 1.1330519855690113e-13,
+      "MSE_closure": 1.3877787807814457e-17
+    },
+    {
+      "rep": 2,
+      "rms": [
+        0.005662846681769726,
+        0.21031880777696274,
+        0.0730696274989989,
+        0.22079469209629093
+      ],
+      "squared_terms": [
+        3.2067832541230396e-05,
+        0.04423400090472301,
+        0.005339170462842456
+      ],
+      "cross_terms": [
+        0.0011835116052988592,
+        -3.290169661367826e-05,
+        -0.002005553050895939
+      ],
+      "vector_closure": 9.428569036629142e-14,
+      "MSE_closure": 1.3877787807814457e-17
+    },
+    {
+      "rep": 3,
+      "rms": [
+        0.005662846681769726,
+        0.21031880777696274,
+        0.07909917120085606,
+        0.23040090408982092
+      ],
+      "squared_terms": [
+        3.2067832541230396e-05,
+        0.04423400090472301,
+        0.006256678884662337
+      ],
+      "cross_terms": [
+        0.0011835116052988592,
+        -3.583754570374761e-05,
+        0.001414154923885113
+      ],
+      "vector_closure": 1.3994361225400098e-13,
+      "MSE_closure": -6.245004513516506e-17
+    }
+  ],
+  "exact_gradient_reconstruction_RMSE": 0.005662846681769726,
+  "local_example": [
+    {
+      "cubic_coefficient": 0,
+      "center_gradient": 2,
+      "population_root": 2.0,
+      "root_bias": 0.0,
+      "first_order_bias": 0.0,
+      "Pplus_at_true_gradient": 0.49999999999999994,
+      "Pplus_at_root": 0.49999999999999994
+    },
+    {
+      "cubic_coefficient": 1,
+      "center_gradient": 2,
+      "population_root": 2.16307144437373,
+      "root_bias": 0.16307144437372978,
+      "first_order_bias": 0.16301077951053755,
+      "Pplus_at_true_gradient": 0.4776644610815809,
+      "Pplus_at_root": 0.49999999999999994
+    }
+  ],
+  "metadata": {
+    "reference_used_only_for_validation": true,
+    "old_MD_not_used": true,
+    "full_grid_shape": [
+      201,
+      201
+    ],
+    "slice_y": 0,
+    "units": "kBT",
+    "MD_scaled_half_status": "pending; inspect JOBS.json"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "data/FIG4.npz": {
+    "baseline_components": [
+      "float64",
+      [
+        3,
+        4
+      ]
+    ],
+    "baseline_rmse": [
+      "float64",
+      [
+        3,
+        250
+      ]
+    ],
+    "narrow_components": [
+      "float64",
+      [
+        3,
+        4
+      ]
+    ],
+    "narrow_rmse": [
+      "float64",
+      [
+        3,
+        250
+      ]
+    ],
+    "narrow_time_ns": [
+      "float64",
+      [
+        250
+      ]
+    ],
+    "total_md_ns": [
+      "float64",
+      [
+        250
+      ]
+    ]
+  }
+}

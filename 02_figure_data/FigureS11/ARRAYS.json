@@ -1,0 +1,17 @@
+{
+  "data/AD_window_roots/ROOTS.npz": {
+    "root_kBT_per_rad": [
+      "float64",
+      [
+        100,
+        25
+      ]
+    ],
+    "time_ps": [
+      "float64",
+      [
+        100
+      ]
+    ]
+  }
+}

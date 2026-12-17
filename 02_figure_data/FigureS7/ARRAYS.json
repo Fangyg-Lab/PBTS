@@ -1,0 +1,18 @@
+{
+  "data/paired_curves.npz": {
+    "rmse": [
+      "float64",
+      [
+        2,
+        3,
+        100
+      ]
+    ],
+    "time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ]
+  }
+}

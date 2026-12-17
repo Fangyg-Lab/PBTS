@@ -1,0 +1,40 @@
+{
+  "data/condensed_si/window_scales.npz": {
+    "epsilon": [
+      "float64",
+      [
+        3
+      ]
+    ],
+    "rmse": [
+      "float64",
+      [
+        3,
+        2,
+        3
+      ]
+    ]
+  },
+  "data/condensed_si/window_oracle.npz": {
+    "epsilon": [
+      "float64",
+      [
+        3
+      ]
+    ],
+    "fes": [
+      "float64",
+      [
+        3,
+        2,
+        1001
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  }
+}

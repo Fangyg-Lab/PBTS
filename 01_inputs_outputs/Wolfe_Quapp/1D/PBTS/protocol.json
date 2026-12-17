@@ -1,0 +1,25 @@
+{
+  "system": "WQ",
+  "windows": 28,
+  "seeds": [
+    150914101,
+    150914203,
+    150914307
+  ],
+  "replicates": 3,
+  "ps_per_window": 1000,
+  "total_production_ns": 84,
+  "segment_ps": 2,
+  "burn_ps": 0.4,
+  "retained_frames_per_segment": 16,
+  "halfwidth": 0.125,
+  "wall_reduced": 200,
+  "dt_ps": 0.002,
+  "family": "WQ_1D",
+  "eta": 0.5,
+  "controller": "Cumulative MBAR from the first segment. Explore the unsampled side for one-sided samples. On other root failures, retain the tilt and issue a warning.",
+  "stopping": "Fixed production budget",
+  "mbar_newton_warmup_ps": 0,
+  "new_production_ns": 84,
+  "numerical_solver": "MBAR normalization may use Newton steps. Vector roots use least squares. The controller updates the applied tilt."
+}

@@ -1,0 +1,43 @@
+{
+  "system": "WQ",
+  "temperature_K": 300,
+  "windows": [
+    20,
+    20
+  ],
+  "replicates": 3,
+  "segment_ps": 2,
+  "burn_ps": 0.4,
+  "retained_frames_per_segment": 17,
+  "ps_per_window": 500,
+  "stopping": "Fixed production budget",
+  "initial_K": [
+    0,
+    0
+  ],
+  "estimator": "cumulative_MBAR_joint_population_balance",
+  "warm_start": "Warm start for numerical initialization",
+  "total_production_ns": 600,
+  "seeds": [
+    150914101,
+    150914203,
+    150914307
+  ],
+  "halfwidth": 0.0775,
+  "wall_reduced": 8000,
+  "dt_ps": 0.002,
+  "gamma_per_ps": 10,
+  "coordinate_range": [
+    -3,
+    3
+  ],
+  "units": "energy kBT; toy dynamics ps",
+  "family": "WQ_2D",
+  "eta": 0.5,
+  "controller": "Bounded cumulative-MBAR log-population-balance update with eta=0.5. Explore the unsampled side for one-sided samples.",
+  "mbar_newton_warmup_ps": 0,
+  "new_production_ns": 600,
+  "numerical_solver": "MBAR normalization may use Newton steps. Vector roots use least squares. The controller updates the applied tilt.",
+  "reused_trajectories": 0,
+  "uniform_controller": true
+}

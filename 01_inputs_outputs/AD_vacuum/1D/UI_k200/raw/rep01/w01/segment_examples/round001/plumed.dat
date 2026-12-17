@@ -1,0 +1,8 @@
+MOLINFO STRUCTURE=../../../../../inputs/input.AD.pdb
+phi: TORSION ATOMS=@phi-2
+psi: TORSION ATOMS=@psi-2
+omega1: TORSION ATOMS=2,5,7,9
+omega2: TORSION ATOMS=9,15,17,19
+q: CUSTOM ARG=phi FUNC=atan2(sin(x-(-3.14159265358979)),cos(x-(-3.14159265358979))) PERIODIC=NO
+us: RESTRAINT ARG=q AT=0 KAPPA=200.0
+PRINT ARG=phi,psi,q,us.bias,omega1,omega2 STRIDE=50 FMT=%.12g FILE=COLVAR

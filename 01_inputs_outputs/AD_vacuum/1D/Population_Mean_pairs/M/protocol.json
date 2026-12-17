@@ -1,0 +1,42 @@
+{
+  "system": "AD 1D original vacuum benchmark",
+  "temperature_K": 300,
+  "windows": 25,
+  "replicates": 3,
+  "ps_per_window": 200,
+  "segment_ps": 2,
+  "burn_ps": 0.4,
+  "retained_frames": 17,
+  "initial_K": 0,
+  "step_cap": 12,
+  "absolute_K_cap": 290,
+  "eta": 0.5,
+  "mbar_newton_warmup_ps": 0,
+  "seeds": [
+    1610124400,
+    1610125500,
+    1610121100
+  ],
+  "stopping": "Fixed budget, no U95 stop",
+  "reference_access": "Reference evaluated after reconstruction. Prior control and reference results were known (unblinded).",
+  "comparison": "Paired runs share initial structures and seed schedules. Noise and trajectories diverge with feedback.",
+  "primary_metrics": [
+    "early root availability and fallback counts",
+    "K histories and root drift",
+    "RMSE at 10/20/50/100 ps per window",
+    "RMSE versus total production MD"
+  ],
+  "queues": [
+    "<LOCAL_QUEUE>"
+  ],
+  "single_window_cores": 1,
+  "experiment": "Reported paired gas-phase AD runs",
+  "total_production_ns": 15,
+  "family": "AD_1D",
+  "controller": "Cumulative MBAR from the first segment. Explore the unsampled side for one-sided samples. On other root failures, retain the tilt and issue a warning.",
+  "numerical_solver": "MBAR normalization may use Newton steps. Vector roots use least squares. The controller updates the applied tilt.",
+  "balance_observable": "q",
+  "comparison_only_change": "Replace sign(q) by q in cumulative MBAR target root; all MD and physical K controller settings unchanged",
+  "source": "<PROJECT_ROOT>/AD_1D",
+  "source_protocol_sha256": "8a30ec01feafca2a2d7a25d72821e3974e0c93e80b76a33208e426477ca8db05"
+}

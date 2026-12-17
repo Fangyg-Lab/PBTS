@@ -1,0 +1,31 @@
+{
+  "data/AD_2D_fixed500/AD_2D_fixed500.npz": {
+    "axis": [
+      "float64",
+      [
+        200
+      ]
+    ],
+    "fes": [
+      "float64",
+      [
+        3,
+        200,
+        200
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        200,
+        200
+      ]
+    ],
+    "valid": [
+      "bool",
+      [
+        3
+      ]
+    ]
+  }
+}

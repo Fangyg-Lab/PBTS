@@ -1,0 +1,31 @@
+{
+  "data/condensed_si/WQ_2D.npz": {
+    "axis": [
+      "float64",
+      [
+        201
+      ]
+    ],
+    "fes": [
+      "float64",
+      [
+        3,
+        201,
+        201
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        201,
+        201
+      ]
+    ],
+    "valid": [
+      "bool",
+      [
+        3
+      ]
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "data/EXPERIMENT.npz": {
+    "N": [
+      "int64",
+      [
+        7
+      ]
+    ],
+    "centers": [
+      "float64",
+      [
+        3
+      ]
+    ],
+    "gradient": [
+      "float64",
+      [
+        3
+      ]
+    ],
+    "indices": [
+      "int64",
+      [
+        3
+      ]
+    ],
+    "roots": [
+      "float64",
+      [
+        3,
+        2
+      ]
+    ],
+    "w0_mean": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ],
+    "w0_sd": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ],
+    "w1_mean": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ],
+    "w1_proposal_density": [
+      "float64",
+      [
+        32769
+      ]
+    ],
+    "w1_proposal_q": [
+      "float64",
+      [
+        32769
+      ]
+    ],
+    "w1_sd": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ],
+    "w2_mean": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ],
+    "w2_sd": [
+      "float64",
+      [
+        7,
+        2
+      ]
+    ]
+  },
+  "data/ORACLE.npz": {
+    "centers": [
+      "float64",
+      [
+        28
+      ]
+    ],
+    "exact_gradient": [
+      "float64",
+      [
+        28
+      ]
+    ],
+    "roots": [
+      "float64",
+      [
+        3,
+        2,
+        28
+      ]
+    ]
+  },
+  "data/COMPARISON.npz": {
+    "WQ_1D_rmse": [
+      "float64",
+      [
+        2,
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_time_ns": [
+      "float64",
+      [
+        500
+      ]
+    ]
+  },
+  "data/SCAN_AND_FES.npz": {
+    "grid": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "residual": [
+      "float64",
+      [
+        3,
+        1001
+      ]
+    ]
+  }
+}

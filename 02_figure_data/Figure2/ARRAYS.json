@@ -1,0 +1,85 @@
+{
+  "data/WQ_1D_panels.npz": {
+    "centers": [
+      "float64",
+      [
+        28
+      ]
+    ],
+    "curves": [
+      "float64",
+      [
+        3,
+        1001
+      ]
+    ],
+    "gradient_reference": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "gradients": [
+      "float64",
+      [
+        3,
+        1001
+      ]
+    ],
+    "points": [
+      "float64",
+      [
+        3,
+        28
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "roots": [
+      "float64",
+      [
+        3,
+        28
+      ]
+    ],
+    "x": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  },
+  "data/WQ_2D.npz": {
+    "axis": [
+      "float64",
+      [
+        201
+      ]
+    ],
+    "fes": [
+      "float64",
+      [
+        3,
+        201,
+        201
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        201,
+        201
+      ]
+    ],
+    "valid": [
+      "bool",
+      [
+        3
+      ]
+    ]
+  }
+}

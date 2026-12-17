@@ -1,0 +1,172 @@
+{
+  "data/Same_history_WHAM/FIGURE_DATA.npz": {
+    "AD_1_PBTS": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_1_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_1_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_1_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_2_PBTS": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_2_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_2_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_2_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_3_PBTS": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_3_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_3_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_3_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_grid": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_reference": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "WQ_1_PBTS": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_1_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_1_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_1_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_2_PBTS": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_2_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_2_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_2_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_3_PBTS": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_3_WHAM 2000 bw0.01": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_3_WHAM 2000 bw0.02": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_3_WHAM 2000 bw0.04": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_grid": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_reference": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  }
+}

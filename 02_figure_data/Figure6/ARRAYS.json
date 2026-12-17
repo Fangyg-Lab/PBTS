@@ -1,0 +1,128 @@
+{
+  "data/COMPARISON.npz": {
+    "AD_1D_OPES_barrier": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_OPES_deltaF": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_OPES_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_PBTS_barrier": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_PBTS_deltaF": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_PBTS_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_UI_k200_barrier": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_UI_k200_deltaF": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_UI_k200_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_eABF_barrier": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_eABF_deltaF": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_eABF_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ],
+    "WQ_1D_OPES_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_PBTS_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_UI_k200_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_eABF_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_time_ns": [
+      "float64",
+      [
+        500
+      ]
+    ]
+  }
+}

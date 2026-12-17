@@ -1,0 +1,103 @@
+{
+  "data/PLOT_DATA.npz": {
+    "fes": [
+      "float64",
+      [
+        3,
+        100,
+        1000
+      ]
+    ],
+    "high": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "low": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "phi_deg": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "prefix_time_ns": [
+      "float64",
+      [
+        9
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "residual": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "root_high": [
+      "float64",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    "root_low": [
+      "float64",
+      [
+        3,
+        2,
+        9
+      ]
+    ],
+    "roots": [
+      "float64",
+      [
+        3,
+        100,
+        25
+      ]
+    ],
+    "time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ]
+  },
+  "data/PSI_DISTRIBUTIONS.npz": {
+    "bin_edges_deg": [
+      "float64",
+      [
+        37
+      ]
+    ],
+    "bin_fraction_percent": [
+      "float64",
+      [
+        2,
+        3,
+        36
+      ]
+    ],
+    "windows": [
+      "int64",
+      [
+        2
+      ]
+    ]
+  }
+}

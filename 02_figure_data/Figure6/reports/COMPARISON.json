@@ -1,0 +1,30 @@
+{
+  "WQ_1D": {
+    "region_A": [
+      -2.5972,
+      -1.20196
+    ],
+    "region_B": [
+      1.00264,
+      2.5972000000000004
+    ],
+    "barrier_start": -1.86636,
+    "barrier_top": -0.3261599999999998,
+    "reference_region_deltaF": 3.317509438093375,
+    "reference_barrier": 11.241175498793304
+  },
+  "AD_1D": {
+    "region_A": [
+      -119.88,
+      -30.240000000000002
+    ],
+    "region_B": [
+      30.240000000000002,
+      99.72
+    ],
+    "barrier_start": -79.2,
+    "barrier_top": -3.5999999999999797,
+    "reference_region_deltaF": 3.079067512541509,
+    "reference_barrier": 14.506608592467256
+  }
+}

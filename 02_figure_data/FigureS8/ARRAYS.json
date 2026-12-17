@@ -1,0 +1,72 @@
+{
+  "data/COMPARISON.npz": {
+    "AD_1D_OPES_low_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_PBTS_low_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_UI_k200_low_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_eABF_low_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ],
+    "WQ_1D_OPES_low_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_PBTS_low_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_UI_k200_low_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_eABF_low_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_time_ns": [
+      "float64",
+      [
+        500
+      ]
+    ]
+  }
+}

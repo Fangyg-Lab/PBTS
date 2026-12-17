@@ -1,0 +1,18 @@
+MOLINFO STRUCTURE=inputs/input.AD.pdb
+phi: TORSION ATOMS=@phi-2
+psi: TORSION ATOMS=@psi-2
+
+opes: OPES_METAD ...
+  ARG=phi,psi
+  SIGMA=ADAPTIVE
+  PACE=500
+  BARRIER=100.0
+  TEMP=300.0
+  FILE=KERNELS
+  STATE_WFILE=STATE
+  STATE_WSTRIDE=500000
+  STORE_STATES
+  RESTART=NO
+...
+
+PRINT FMT=%g STRIDE=250 FILE=COLVAR ARG=phi,psi,opes.bias,opes.rct,opes.zed,opes.neff,opes.nker

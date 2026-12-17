@@ -1,0 +1,38 @@
+{
+  "system": "AD",
+  "temperature_K": 300,
+  "windows": [
+    20,
+    20
+  ],
+  "replicates": 3,
+  "segment_ps": 2,
+  "burn_ps": 0.4,
+  "retained_frames_per_segment": 17,
+  "ps_per_window": 500,
+  "stopping": "Fixed production budget",
+  "initial_K": [
+    0,
+    0
+  ],
+  "estimator": "cumulative_MBAR_joint_population_balance",
+  "warm_start": "Warm start for numerical initialization",
+  "total_production_ns": 600,
+  "seeds": [
+    1420131000,
+    1520131000,
+    1620131000
+  ],
+  "halfwidth_rad": 0.13,
+  "wall_kjmol_rad2": 1200,
+  "dt_ps": 0.002,
+  "units": "energy kJ/mol; coordinates radians",
+  "historical_initial_preparation_cost": "not included; archived initial structure library",
+  "gromacs_env": "<GMX_ENV>",
+  "family": "AD_2D",
+  "eta": 0.5,
+  "controller": "Cumulative MBAR from the first segment. Explore the unsampled side for one-sided samples. On other root failures, retain the tilt and issue a warning.",
+  "mbar_newton_warmup_ps": 0,
+  "new_production_ns": 600,
+  "numerical_solver": "MBAR normalization may use Newton steps. Vector roots use least squares. The controller updates the applied tilt."
+}

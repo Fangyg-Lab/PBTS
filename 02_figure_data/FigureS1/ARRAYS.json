@@ -1,0 +1,214 @@
+{
+  "data/AD_1D/UNCERTAINTY.npz": {
+    "rep1_block10_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_block10_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_block20_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_block20_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_block40_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_block40_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep1_point": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block10_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block10_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block20_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block20_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block40_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_block40_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep2_point": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block10_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block10_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block20_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block20_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block40_high": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_block40_low": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "rep3_point": [
+      "float64",
+      [
+        1000
+      ]
+    ]
+  },
+  "data/AD_1D/PLOT_DATA.npz": {
+    "phi_deg": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1000
+      ]
+    ]
+  },
+  "data/condensed_si/WQ_bootstrap.npz": {
+    "grid": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep1_block100_high": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep1_block100_low": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep1_point": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep2_block100_high": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep2_block100_low": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep2_point": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep3_block100_high": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep3_block100_low": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "rep3_point": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  },
+  "data/AD_1D/COMPARISON.npz": {
+    "WQ_1D_reference": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "data/update_interval/RMSE_plot_data.npz": {
+    "AD_1D_1ps_pooled": [
+      "float64",
+      [
+        200
+      ]
+    ],
+    "AD_1D_1ps_rmse": [
+      "float64",
+      [
+        3,
+        200
+      ]
+    ],
+    "AD_1D_1ps_time_ns": [
+      "float64",
+      [
+        200
+      ]
+    ],
+    "AD_1D_2ps_pooled": [
+      "float64",
+      [
+        100
+      ]
+    ],
+    "AD_1D_2ps_rmse": [
+      "float64",
+      [
+        3,
+        100
+      ]
+    ],
+    "AD_1D_2ps_time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ],
+    "AD_1D_4ps_pooled": [
+      "float64",
+      [
+        50
+      ]
+    ],
+    "AD_1D_4ps_rmse": [
+      "float64",
+      [
+        3,
+        50
+      ]
+    ],
+    "AD_1D_4ps_time_ns": [
+      "float64",
+      [
+        50
+      ]
+    ],
+    "WQ_1D_1ps_pooled": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "WQ_1D_1ps_rmse": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "WQ_1D_1ps_time_ns": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "WQ_1D_2ps_pooled": [
+      "float64",
+      [
+        500
+      ]
+    ],
+    "WQ_1D_2ps_rmse": [
+      "float64",
+      [
+        3,
+        500
+      ]
+    ],
+    "WQ_1D_2ps_time_ns": [
+      "float64",
+      [
+        500
+      ]
+    ],
+    "WQ_1D_4ps_pooled": [
+      "float64",
+      [
+        250
+      ]
+    ],
+    "WQ_1D_4ps_rmse": [
+      "float64",
+      [
+        3,
+        250
+      ]
+    ],
+    "WQ_1D_4ps_time_ns": [
+      "float64",
+      [
+        250
+      ]
+    ]
+  }
+}

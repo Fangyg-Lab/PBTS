@@ -1,0 +1,28 @@
+{
+  "data/COMPARISON.npz": {
+    "AD_1D_grid": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "AD_1D_reference": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "WQ_1D_grid": [
+      "float64",
+      [
+        1001
+      ]
+    ],
+    "WQ_1D_reference": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "data/AD_1D/PLOT_DATA.npz": {
+    "fes": [
+      "float64",
+      [
+        3,
+        100,
+        1000
+      ]
+    ],
+    "high": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "low": [
+      "float64",
+      [
+        3,
+        1000
+      ]
+    ],
+    "phi_deg": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "reference": [
+      "float64",
+      [
+        1000
+      ]
+    ],
+    "time_ns": [
+      "float64",
+      [
+        100
+      ]
+    ]
+  },
+  "data/AD_1D/COMPARISON.npz": {
+    "WQ_1D_PBTS_fes": [
+      "float64",
+      [
+        3,
+        500,
+        1001
+      ]
+    ],
+    "WQ_1D_reference": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  },
+  "data/condensed_si/WQ_bootstrap.npz": {
+    "centers": [
+      "float64",
+      [
+        28
+      ]
+    ],
+    "grid": [
+      "float64",
+      [
+        1001
+      ]
+    ]
+  }
+}

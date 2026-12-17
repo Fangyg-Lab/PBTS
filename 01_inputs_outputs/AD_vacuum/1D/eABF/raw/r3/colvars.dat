@@ -1,0 +1,28 @@
+colvarsTrajFrequency 50
+colvarsRestartFrequency 25000
+colvar {
+ name phi
+ extendedLagrangian on
+ extendedFluctuation 5.0
+ extendedTimeConstant 200
+ extendedLangevinDamping 1.0
+ extendedTemp 300
+ width 1.0
+ lowerBoundary -180
+ upperBoundary 180
+ dihedral {
+  group1 { atomNumbers 5 }
+  group2 { atomNumbers 7 }
+  group3 { atomNumbers 9 }
+  group4 { atomNumbers 15 }
+ }
+}
+abf {
+ name abf
+ colvars phi
+ fullSamples 200
+ outputFreq 25000
+ CZARestimator yes
+ writeCZARwindowFile yes
+ historyFreq 25000
+}
